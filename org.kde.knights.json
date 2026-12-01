@@ -116,8 +116,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/plasma-activities-6.8.3.tar.xz",
-                    "sha256": "bdd3c491e74a2c4b1afa3c8074edfbf8b024b6584c945e56ed9f3a28254c80f1",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/plasma-activities-6.8.4.tar.xz",
+                    "sha256": "95b6b1c64b0d4f4d0af56bffacf65477620d1320bc6ff2af8c41af93e71e5c01",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8761,
@@ -137,8 +137,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/libplasma-6.8.3.tar.xz",
-                    "sha256": "76f081f2d96c7dccf1f29fa0a301572d0115b0c5bec1b32ede0fea4a45c254c4",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/libplasma-6.8.4.tar.xz",
+                    "sha256": "2d935997e8475a825b7e47f48dfe47eee82e097c56f28e970951d46eb3e96254",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8761,
